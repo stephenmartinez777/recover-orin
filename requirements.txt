@@ -1,0 +1,2 @@
+# think this all we need for it.. default install one else 
+pyserial>=3.5
